@@ -6,10 +6,10 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { Menu, X, ArrowRight } from 'lucide-react';
 
 const navLinks = [
-  { name: 'Solutions', href: '#solutions' },
-  { name: 'About', href: '#about' },
-  { name: 'Case Studies', href: '#case-studies' },
-  { name: 'Careers', href: '#careers' },
+  { name: 'Solutions', href: '/services' },
+  { name: 'About', href: '/about' },
+  { name: 'Case Studies', href: '/#case-studies' },
+  { name: 'Careers', href: '/#careers' },
 ];
 
 export const Navbar = () => {
@@ -38,7 +38,7 @@ export const Navbar = () => {
                 A
               </div>
               <span className="font-outfit font-bold text-2xl tracking-tight text-foreground">
-                Arcturus
+                Alimenter Tech Solution
               </span>
             </Link>
           </div>
@@ -55,7 +55,7 @@ export const Navbar = () => {
               </Link>
             ))}
             <Link 
-              href="#contact"
+              href="/contact"
               className="px-5 py-2.5 bg-primary text-white text-sm font-semibold rounded-full hover:bg-primary-hover transition-all flex items-center group"
             >
               Get Started
@@ -96,7 +96,7 @@ export const Navbar = () => {
                 </Link>
               ))}
               <Link
-                href="#contact"
+                href="/contact"
                 className="block w-full text-center mt-4 px-5 py-3 bg-primary text-white font-semibold rounded-full"
                 onClick={() => setMobileMenuOpen(false)}
               >

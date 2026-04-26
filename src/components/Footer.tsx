@@ -15,7 +15,7 @@ export const Footer = () => {
                 A
               </div>
               <span className="font-outfit font-bold text-2xl tracking-tight">
-                Arcturus
+                Alimenter Tech Solution
               </span>
             </Link>
             <p className="text-white/60 leading-relaxed mb-8">
@@ -33,20 +33,20 @@ export const Footer = () => {
           <div>
             <h4 className="font-bold text-lg mb-8">Solutions</h4>
             <ul className="space-y-4 text-white/60">
-              <li><Link href="#" className="hover:text-primary transition-colors">Oracle Cloud ERP</Link></li>
-              <li><Link href="#" className="hover:text-primary transition-colors">AI & Automation</Link></li>
-              <li><Link href="#" className="hover:text-primary transition-colors">Managed Services</Link></li>
-              <li><Link href="#" className="hover:text-primary transition-colors">Experience Design</Link></li>
+              <li><Link href="/services" className="hover:text-primary transition-colors">Oracle Cloud ERP</Link></li>
+              <li><Link href="/services" className="hover:text-primary transition-colors">AI & Automation</Link></li>
+              <li><Link href="/services" className="hover:text-primary transition-colors">Managed Services</Link></li>
+              <li><Link href="/services" className="hover:text-primary transition-colors">Experience Design</Link></li>
             </ul>
           </div>
 
           <div>
             <h4 className="font-bold text-lg mb-8">Company</h4>
             <ul className="space-y-4 text-white/60">
-              <li><Link href="#" className="hover:text-primary transition-colors">About Us</Link></li>
-              <li><Link href="#" className="hover:text-primary transition-colors">Case Studies</Link></li>
-              <li><Link href="#" className="hover:text-primary transition-colors">Careers</Link></li>
-              <li><Link href="#" className="hover:text-primary transition-colors">Contact</Link></li>
+              <li><Link href="/about" className="hover:text-primary transition-colors">About Us</Link></li>
+              <li><Link href="/#case-studies" className="hover:text-primary transition-colors">Case Studies</Link></li>
+              <li><Link href="/#careers" className="hover:text-primary transition-colors">Careers</Link></li>
+              <li><Link href="/contact" className="hover:text-primary transition-colors">Contact</Link></li>
             </ul>
           </div>
 
@@ -67,7 +67,7 @@ export const Footer = () => {
         </div>
 
         <div className="pt-12 border-t border-white/5 flex flex-col md:row justify-between items-center text-white/40 text-sm">
-          <p>© 2024 Arcturus Consulting Services Inc. All rights reserved.</p>
+          <p>© 2024 Alimenter Tech Solution Inc. All rights reserved.</p>
           <div className="flex space-x-8 mt-6 md:mt-0">
             <Link href="#" className="hover:text-white transition-colors">Privacy Policy</Link>
             <Link href="#" className="hover:text-white transition-colors">Terms of Service</Link>
